@@ -1,0 +1,70 @@
+{
+    "capacity_g": 180,
+    "temp_limit_c": -20,
+    "tubes": [
+        {
+            "id": "T-01",
+            "mass_g": 16.4,
+            "priority": 5,
+            "sealed": true,
+            "site": "Jezero Delta Front",
+            "temp_c": -38
+        },
+        {
+            "id": "T-02",
+            "mass_g": 15.1,
+            "priority": 5,
+            "sealed": true,
+            "site": "Jezero Delta Front",
+            "temp_c": -41
+        },
+        {
+            "id": "T-03",
+            "mass_g": 18.2,
+            "priority": 4,
+            "sealed": true,
+            "site": "Crater Rim Talus",
+            "temp_c": -35
+        },
+        {
+            "id": "T-04",
+            "mass_g": 14.6,
+            "priority": 4,
+            "sealed": true,
+            "site": "Ancient Lakebed",
+            "temp_c": -44
+        },
+        {
+            "id": "T-05",
+            "mass_g": 13.8,
+            "priority": 3,
+            "sealed": false,
+            "site": "Carbonate Margin",
+            "temp_c": -30
+        },
+        {
+            "id": "T-06",
+            "mass_g": 17.5,
+            "priority": 3,
+            "sealed": true,
+            "site": "Basalt Flow Unit",
+            "temp_c": -8
+        },
+        {
+            "id": "T-07",
+            "mass_g": 11.9,
+            "priority": 2,
+            "sealed": true,
+            "site": "Regolith Blanket",
+            "temp_c": -47
+        },
+        {
+            "id": "T-08",
+            "mass_g": 12.3,
+            "priority": 1,
+            "sealed": false,
+            "site": "Dune Field Edge",
+            "temp_c": -12
+        }
+    ]
+}
