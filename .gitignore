@@ -1,0 +1,5 @@
+bin/.ara1496-bin
+__pycache__/
+*.pyc
+.DS_Store
+target/
